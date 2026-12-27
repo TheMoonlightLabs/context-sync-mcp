@@ -1,0 +1,18 @@
+{
+  "name": "context-sync-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency local-first MCP server & CLI for syncing live working memory, decisions, and task state across Cursor, Claude Code, and Pi.",
+  "type": "module",
+  "main": "./src/store.mjs",
+  "bin": {
+    "context-sync-mcp": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/store.test.mjs"
+  },
+  "keywords": ["mcp", "cursor", "claude-code", "pi", "context-sync", "cli"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
